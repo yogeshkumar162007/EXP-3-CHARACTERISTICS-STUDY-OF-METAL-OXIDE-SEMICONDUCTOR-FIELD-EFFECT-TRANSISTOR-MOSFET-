@@ -24,7 +24,8 @@ Saturation Region: The MOSFET operates in saturation when VGS > VT and VDS ≥ (
 Drain resistance is obtained from the slope of the drain characteristic:
 rd = dVDS / dID    (with VGS kept constant)
 4. CIRCUIT DIAGRAM
-5. <img width="1535" height="862" alt="exp 3" src="https://github.com/user-attachments/assets/199936f8-9a20-464e-8cf4-2d220e37f76f" />
+5. <img width="1535" height="862" alt="exp 3 diagram" src="https://github.com/user-attachments/assets/8a97ca01-c92d-4661-81ba-9b2023599470" />
+
 
 A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is varied while maintaining a constant VDS, and the corresponding ID is observed.
 [Insert LTspice Transfer Characteristics Circuit Diagram Here]
@@ -72,6 +73,7 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 8			
 Repeat the observation for different constant values of VGS.
 Simulation Results
+<img width="1528" height="862" alt="exp 3 output" src="https://github.com/user-attachments/assets/864eb2d1-a7f3-4191-ba08-4b8d0bde942e" />
 
  ID vs. VDS for different values of VGS.
 
